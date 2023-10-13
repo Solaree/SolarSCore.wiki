@@ -1,6 +1,6 @@
 ## Welcome to the SolarSCore Wiki!
 
-Here you can see versions of Supercell games and what encryption they use
+Here you can see versions of Supercell games and what encryption they have
 
 ---
 
